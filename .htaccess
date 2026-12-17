@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^barrelpumpmanufacturers\.com$ [NC]
+RewriteRule ^(.*)$ https://www.barrelpumpmanufacturers.com/$1 [R=301,L]
